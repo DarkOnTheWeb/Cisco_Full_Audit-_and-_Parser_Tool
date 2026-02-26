@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
-Cisco Enterprise Security Auditor - Ultimate Edition
-===================================================
+Cisco Security Auditor
 A standalone offline Python 3 tool for deep security auditing of Cisco configuration files.
 No external dependencies - uses only Python standard library.
 """
@@ -3047,3 +3046,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
