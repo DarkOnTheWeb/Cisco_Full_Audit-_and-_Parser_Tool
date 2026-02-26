@@ -1,12 +1,19 @@
-# Cisco Full Audit & Parser Tool
+# Cisco Config Parser + Security Audit (WIP)
 
-A set of Python scripts for collecting, parsing, and auditing Cisco device configurations.
-Designed for quick analysis, configuration review, and preparation of audit data.
+Small Python toolkit to parse Cisco configs / command dumps and run basic security checks.
+Made to quickly review configs and generate audit-ready reports (txt/html/json).
 
-## Repository Contents
-- **Config Collector.py** — collects or prepares Cisco configuration data.
-- **Full Audit Tool.py** — parses and audits configuration files.
+## What’s inside
+- **Config Collector.py** — helper for collecting / preparing config dumps.
+- **Full Audit Tool.py** — parser + rule-based security audit.
+
+## Features
+- Parses raw running-config or structured command output
+- Detects basic security misconfigs (AAA / SSH / SNMP / VLAN / logging / routing, etc.)
+- Generates reports: TXT / HTML / JSON
+
+## Status
+WIP / prototype. Checks list will be expanded over time.
 
 ## Requirements
-- Python 3.9 or newer
-- Required Python modules (install if needed):
+- Python 3.9+
